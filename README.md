@@ -1,2 +1,6 @@
 # Git-Practice
-Devnet activities
+
+## Hello, this is my first practice
+
+Devnet Practices
+
